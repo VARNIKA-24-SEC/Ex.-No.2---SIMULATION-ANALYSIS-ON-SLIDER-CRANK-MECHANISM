@@ -19,8 +19,9 @@
 ###  Configuration diagram
 ###  Assume scale 1:10
 ###  1. Draw a horizontal line and locate C 
-###  2. At C, draw CB of length 20 mm inclined at 1200 
+###  2. At C, draw CB of length 20 mm inclined at 104
 ###  3. With B as centre, BA 60mm, draw an arc to cut the horizontal at A. Join BA to complete the configuration diagram 
+###  4.stimulation is run using virtual labs
 
 ## Output:
 <img width="1653" height="897" alt="Screenshot 2026-12-03 103742" src="https://github.com/user-attachments/assets/d1c38094-f4f0-4d80-8066-f7c2fe9c0c6a" />
